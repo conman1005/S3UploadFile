@@ -1,0 +1,19 @@
+{
+  "name": "s3upload",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Upload to AWS S3",
+  "main": "index.js",
+  "scripts": {
+    "test": "test"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.901.0",
+    "@aws-sdk/s3-request-presigner": "^3.901.0",
+    "aws-sdk": "^2.1692.0",
+    "express": "^5.1.0",
+    "multer": "^2.0.2"
+  }
+}
